@@ -1,0 +1,18 @@
+{
+	"extends": "../tsconfig.base.json",
+	"compilerOptions": {
+		"rootDir": "./src",
+		"outDir": "./out",
+		"module": "commonjs",
+		"moduleResolution": "node10",
+		"ignoreDeprecations": "6.0",
+		"skipLibCheck": true,
+		"lib": ["ES2022"],
+		"noUnusedLocals": false,
+		"noUnusedParameters": false
+	},
+	"include": [
+		"src/**/*",
+		"../../src/vscode-dts/vscode.d.ts"
+	]
+}

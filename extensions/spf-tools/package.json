@@ -1,0 +1,79 @@
+{
+	"name": "spf-tools",
+	"displayName": "%displayName%",
+	"description": "%description%",
+	"publisher": "spfactory",
+	"license": "MIT",
+	"version": "1.0.0",
+	"engines": {
+		"vscode": "^1.100.0"
+	},
+	"categories": [
+		"Other"
+	],
+	"activationEvents": [
+		"onStartupFinished"
+	],
+	"main": "./out/extension.js",
+	"contributes": {
+		"viewsContainers": {
+			"activitybar": [
+				{
+					"id": "spf-deploy",
+					"title": "SPF Deploy (FTP/API)",
+					"icon": "$(cloud-upload)"
+				},
+				{
+					"id": "spf-factory",
+					"title": "SP Factory",
+					"icon": "$(organization)"
+				}
+			]
+		},
+		"views": {
+			"spf-deploy": [
+				{
+					"type": "webview",
+					"id": "spfTools.deployPanel",
+					"name": "FTP / API Deploy"
+				}
+			],
+			"spf-factory": [
+				{
+					"type": "webview",
+					"id": "spfTools.factoryPanel",
+					"name": "SP Factory"
+				}
+			]
+		},
+		"commands": [
+			{
+				"command": "spfTools.openDeploy",
+				"title": "%command.openDeploy%",
+				"category": "SPF"
+			},
+			{
+				"command": "spfTools.openFactory",
+				"title": "%command.openFactory%",
+				"category": "SPF"
+			}
+		],
+		"menus": {
+			"commandPalette": [
+				{
+					"command": "spfTools.openDeploy"
+				},
+				{
+					"command": "spfTools.openFactory"
+				}
+			]
+		}
+	},
+	"scripts": {
+		"compile": "tsc -p ./"
+	},
+	"devDependencies": {
+		"@types/vscode": "^1.110.0",
+		"typescript": "^6.0.2"
+	}
+}

@@ -1,0 +1,6 @@
+{
+	"displayName": "SPF Tools",
+	"description": "FTP/API deployment and SP Factory integration for SPF VibeCode",
+	"command.openDeploy": "Open Deploy Panel",
+	"command.openFactory": "Open SP Factory"
+}
